@@ -1,0 +1,45 @@
+.post-type-shop_order .status-fulfilled,
+.woocommerce-page #wpbody-content .status-fulfilled,
+.woocommerce-orders-table__row.status-fulfilled td.order-status mark,
+.woocommerce-table__line-item.order-status.status-fulfilled mark,
+.post-type-shop_order .status-wc-tcgconn-fulfilled,
+.woocommerce-page #wpbody-content .status-wc-tcgconn-fulfilled,
+.woocommerce-orders-table__row.status-wc-tcgconn-fulfilled td.order-status mark,
+tr[data-status="wc-tcgconn-fulfilled"] td.order-status mark {
+    background: #2ecc71;
+    color: #fff;
+}
+
+.post-type-shop_order .status-fulfilled mark.order-status,
+.woocommerce-page #wpbody-content .status-fulfilled mark.order-status,
+.post-type-shop_order .status-wc-tcgconn-fulfilled mark.order-status,
+.woocommerce-page #wpbody-content .status-wc-tcgconn-fulfilled mark.order-status {
+    background: #2ecc71;
+    color: #fff;
+}
+
+.tcgconnect-order-actions-inline,
+.tcgconnect-documents-actions {
+    margin: 10px;
+}
+
+.tcgconnect-order-actions-inline .tcgconnect-print-doc,
+.tcgconnect-documents-actions .tcgconnect-print-doc {
+    margin-right: 6px;
+}
+
+.tcgconnect-order-actions-inline .tcgconnect-print-doc:last-child,
+.tcgconnect-documents-actions .tcgconnect-print-doc:last-child {
+    margin-right: 0;
+}
+
+.tcgconnect-tracking-link {
+    color: #0073aa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.tcgconnect-tracking-link:hover {
+    color: #005a87;
+    text-decoration: underline;
+}

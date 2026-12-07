@@ -1,0 +1,51 @@
+/* TCG Admin Styles */
+.tcgconnect-admin-page {
+    max-width: 800px;
+}
+
+.tcgconnect-status-connected {
+    color: #008000;
+}
+
+.tcgconnect-status-disconnected {
+    color: #FF0000;
+}
+
+.tcgconnect-token-table {
+    margin-top: 20px;
+}
+
+.tcgconnect-token-input {
+    width: 100%;
+    cursor: pointer;
+    font-family: monospace;
+}
+
+/* Additional styles for better UX */
+.tcgconnect-app-screen .notice {
+    margin: 15px 0;
+}
+
+.tcgconnect-app-screen .button.update {
+    background-color: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+.tcgconnect-app-screen .button.update:hover {
+    background-color: #005a87;
+    border-color: #005a87;
+}
+
+.tcgconnect-app-screen #status-text {
+    position: relative;
+    bottom: 1px;
+}
+
+.tcgconnect-admin-top-actions {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 1em 0;
+}
